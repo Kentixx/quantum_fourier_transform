@@ -1,0 +1,5 @@
+Python 3.14.4 (main, Aug 20 2026, 10:41:58) [GCC 15.2.0]
+Platform Linux-7.0.0-44-generic-x86_64-with-glibc2.43
+NumPy 2.5.5
+Qiskit 2.6.2
+Repeats 7
