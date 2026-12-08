@@ -7,13 +7,13 @@ def my_qft2d(height: int, width: int) -> QuantumCircuit:
     x_size, y_size = int(np.log2(width)), int(np.log2(height))
     qc = QuantumCircuit(x_size + y_size)
     qc.compose(
-        my_qft.my_qft(y_size),
-        qubits=range(y_size),
+        my_qft.my_qft(x_size),
+        qubits=range(x_size),
         inplace=True
     )
     qc.compose(
-        my_qft.my_qft(x_size),
-        qubits=range(y_size, y_size + x_size),
+        my_qft.my_qft(y_size),
+        qubits=range(x_size, x_size + y_size),
         inplace=True
     )
     return qc

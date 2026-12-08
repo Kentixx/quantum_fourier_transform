@@ -1,6 +1,7 @@
 import numpy as np
 from qiskit.quantum_info import Statevector
 
+# Returns quantum state vector and image norm to store
 def amplitude_encode(image: np.ndarray) -> tuple[Statevector, float]:
     image = image.astype(np.float64).flatten()
     image_norm = np.linalg.norm(image)
